@@ -1,6 +1,6 @@
 import * as SecureStore from 'expo-secure-store';
 
-export const API_BASE_URL = 'http://72.60.95.121/api';
+export const API_BASE_URL = 'https://apiwasla.rawaes.com';
 
 const TOKEN_KEY = 'wasla_restaurant_token';
 
