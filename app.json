@@ -30,17 +30,12 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "versionCode": 2
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "extra": {
-      "eas": {
-        "projectId": "a87dcff7-37ff-4a71-b470-ad3666e3233e"
-      }
-    },
-    "owner": "nouralasmar",
     "plugins": [
       [
         "expo-build-properties",
@@ -58,6 +53,12 @@
           "color": "#FF6B54"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "31aba89b-707c-4f59-a93f-72886ee8cfa0"
+      }
+    },
+    "owner": "heshamahmedbadr"
   }
 }
